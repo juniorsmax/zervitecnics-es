@@ -30,8 +30,6 @@ zervitecnics-es/
 │   ├── mantenimiento-marcas/        # Mantenimiento por marca
 │   ├── guias/                       # Contenido editorial informativo
 │   └── legal/                       # Aviso legal, cookies, privacidad
-├── docs/                            # Documentación interna del proyecto
-│   └── MAPA_PALABRAS_CLAVE.md       # Mapa de keywords por intención
 └── tools/                           # Generadores Node y datos fuente
     ├── data/                        # JSONs de ciudades, marcas, capacidades…
     └── *.js                         # Scripts de generación de páginas y sitemap
@@ -89,7 +87,7 @@ El inventario completo de intenciones y palabras clave por tipo de página
 (hub, precios, ofertas, subvenciones, categorías, marcas raíz, marca-ciudad,
 marca-capacidad, capacidad-ciudad, zonas, mantenimiento, guías, legal y
 portada), junto con las canibalizaciones detectadas y los huecos de intención,
-vive en [`docs/MAPA_PALABRAS_CLAVE.md`](docs/MAPA_PALABRAS_CLAVE.md).
+vive en el repositorio privado del proyecto.
 
 Validar con Search Console cuando haya al menos 60 días de datos.
 
@@ -101,7 +99,7 @@ cumplir todos los puntos siguientes **antes de publicarse**:
 - **a) Keyword e intención asignadas.** Tener una *keyword principal* y una
   *intención* (informativa / comparación / transaccional / local) asignadas
   en el mapa, y quedar registrada en
-  [`docs/MAPA_PALABRAS_CLAVE.md`](docs/MAPA_PALABRAS_CLAVE.md).
+  el mapa de palabras clave (repositorio privado).
 - **b) Sin solapamiento de keyword principal.** No atacar la misma keyword
   principal que otra página existente. Si hay solapamiento, decidir cuál gana
   (y la perdedora se funde, se canonicaliza o cambia de eje).
@@ -132,4 +130,4 @@ Para cualquier modificación o soporte, contacta con el desarrollador.
 
 ## Seguridad
 
-Hay protecciones pendientes que GitHub Pages no permite. Ver [docs/PENDIENTES_SEGURIDAD.md](docs/PENDIENTES_SEGURIDAD.md).
+El seguimiento de seguridad se lleva en el repositorio privado del proyecto.
