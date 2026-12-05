@@ -6,10 +6,15 @@
 
 'use strict';
 
-/* ── Seguridad Anti-Clickjacking ── */
+/* ── Seguridad Anti-Clickjacking ──
+   Si otra web muestra esta página dentro de la suya (iframe), se esconde entera.
+   Antes se intentaba sacar la página del iframe (top.location), pero los navegadores
+   actuales lo bloquean sin un clic del usuario y la página seguía viéndose. */
 (function() {
-  if (window.self !== window.top) {
-    window.top.location = window.self.location;
+  var dentro = true;
+  try { dentro = window.self !== window.top; } catch (e) { dentro = true; }
+  if (dentro) {
+    document.documentElement.style.setProperty('display', 'none', 'important');
   }
 })();
 
