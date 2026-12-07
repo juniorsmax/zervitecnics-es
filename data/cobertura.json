@@ -1,0 +1,380 @@
+{
+ "_nota": "Zona de cobertura elegida por el titular (7-dic-2026) en el mapa privado. Barrios de Barcelona por cruce de polígonos de códigos postales (CartoCiudad) con los barrios oficiales del Ayuntamiento. Editar aquí y ejecutar: node tools/add-cobertura.js",
+ "barcelona": [
+  {
+   "cp": "08001",
+   "barrios": [
+    "el Raval"
+   ]
+  },
+  {
+   "cp": "08002",
+   "barrios": [
+    "el Barri Gòtic"
+   ]
+  },
+  {
+   "cp": "08003",
+   "barrios": [
+    "Sant Pere, Santa Caterina i la Ribera",
+    "la Barceloneta"
+   ]
+  },
+  {
+   "cp": "08004",
+   "barrios": [
+    "el Poble-sec",
+    "la Font de la Guatlla"
+   ]
+  },
+  {
+   "cp": "08005",
+   "barrios": [
+    "el Poblenou",
+    "la Vila Olímpica del Poblenou"
+   ]
+  },
+  {
+   "cp": "08006",
+   "barrios": [
+    "Sant Gervasi - Galvany",
+    "el Putxet i el Farró"
+   ]
+  },
+  {
+   "cp": "08007",
+   "barrios": [
+    "la Dreta de l'Eixample",
+    "l'Antiga Esquerra de l'Eixample"
+   ]
+  },
+  {
+   "cp": "08008",
+   "barrios": [
+    "la Dreta de l'Eixample",
+    "l'Antiga Esquerra de l'Eixample"
+   ]
+  },
+  {
+   "cp": "08009",
+   "barrios": [
+    "la Dreta de l'Eixample"
+   ]
+  },
+  {
+   "cp": "08010",
+   "barrios": [
+    "la Dreta de l'Eixample"
+   ]
+  },
+  {
+   "cp": "08011",
+   "barrios": [
+    "l'Antiga Esquerra de l'Eixample",
+    "Sant Antoni"
+   ]
+  },
+  {
+   "cp": "08012",
+   "barrios": [
+    "la Vila de Gràcia"
+   ]
+  },
+  {
+   "cp": "08013",
+   "barrios": [
+    "el Fort Pienc",
+    "la Sagrada Família"
+   ]
+  },
+  {
+   "cp": "08014",
+   "barrios": [
+    "Sants",
+    "la Bordeta",
+    "Hostafrancs"
+   ]
+  },
+  {
+   "cp": "08015",
+   "barrios": [
+    "la Nova Esquerra de l'Eixample",
+    "Sant Antoni"
+   ]
+  },
+  {
+   "cp": "08016",
+   "barrios": [
+    "Porta",
+    "la Prosperitat",
+    "Vilapicina i la Torre Llobeta"
+   ]
+  },
+  {
+   "cp": "08017",
+   "barrios": [
+    "Vallvidrera, el Tibidabo i les Planes",
+    "Sarrià",
+    "les Tres Torres"
+   ]
+  },
+  {
+   "cp": "08018",
+   "barrios": [
+    "el Parc i la Llacuna del Poblenou",
+    "el Clot",
+    "Provençals del Poblenou"
+   ]
+  },
+  {
+   "cp": "08019",
+   "barrios": [
+    "el Besòs i el Maresme",
+    "Diagonal Mar i el Front Marítim del Poblenou",
+    "Provençals del Poblenou"
+   ]
+  },
+  {
+   "cp": "08020",
+   "barrios": [
+    "la Verneda i la Pau",
+    "Sant Martí de Provençals",
+    "Provençals del Poblenou"
+   ]
+  },
+  {
+   "cp": "08021",
+   "barrios": [
+    "Sant Gervasi - Galvany"
+   ]
+  },
+  {
+   "cp": "08022",
+   "barrios": [
+    "Sant Gervasi - la Bonanova"
+   ]
+  },
+  {
+   "cp": "08023",
+   "barrios": [
+    "Vallcarca i els Penitents",
+    "el Putxet i el Farró",
+    "el Coll"
+   ]
+  },
+  {
+   "cp": "08024",
+   "barrios": [
+    "la Salut",
+    "Can Baró",
+    "la Vila de Gràcia"
+   ]
+  },
+  {
+   "cp": "08025",
+   "barrios": [
+    "la Sagrada Família",
+    "el Baix Guinardó",
+    "el Camp d'en Grassot i Gràcia Nova"
+   ]
+  },
+  {
+   "cp": "08026",
+   "barrios": [
+    "el Camp de l'Arpa del Clot",
+    "el Clot"
+   ]
+  },
+  {
+   "cp": "08027",
+   "barrios": [
+    "la Sagrera",
+    "el Congrés i els Indians",
+    "Navas"
+   ]
+  },
+  {
+   "cp": "08028",
+   "barrios": [
+    "la Maternitat i Sant Ramon",
+    "Sants - Badal"
+   ]
+  },
+  {
+   "cp": "08029",
+   "barrios": [
+    "la Nova Esquerra de l'Eixample",
+    "les Corts"
+   ]
+  },
+  {
+   "cp": "08030",
+   "barrios": [
+    "Sant Andreu",
+    "el Bon Pastor",
+    "Baró de Viver"
+   ]
+  },
+  {
+   "cp": "08031",
+   "barrios": [
+    "Horta",
+    "el Turó de la Peira",
+    "Vilapicina i la Torre Llobeta"
+   ]
+  },
+  {
+   "cp": "08032",
+   "barrios": [
+    "el Carmel",
+    "la Font d'en Fargues",
+    "Horta"
+   ]
+  },
+  {
+   "cp": "08033",
+   "barrios": [
+    "Torre Baró",
+    "la Trinitat Vella",
+    "Vallbona"
+   ]
+  },
+  {
+   "cp": "08034",
+   "barrios": [
+    "Pedralbes",
+    "Sarrià"
+   ]
+  },
+  {
+   "cp": "08035",
+   "barrios": [
+    "Montbau",
+    "Horta",
+    "Sant Genís dels Agudells"
+   ]
+  },
+  {
+   "cp": "08036",
+   "barrios": [
+    "l'Antiga Esquerra de l'Eixample"
+   ]
+  },
+  {
+   "cp": "08037",
+   "barrios": [
+    "la Dreta de l'Eixample",
+    "el Camp d'en Grassot i Gràcia Nova"
+   ]
+  },
+  {
+   "cp": "08038",
+   "barrios": [
+    "el Poble-sec",
+    "la Marina de Port",
+    "la Marina del Prat Vermell"
+   ]
+  },
+  {
+   "cp": "08039",
+   "barrios": [
+    "el Port",
+    "la Marina del Prat Vermell"
+   ]
+  },
+  {
+   "cp": "08040",
+   "barrios": [
+    "la Zona Franca",
+    "la Marina del Prat Vermell"
+   ]
+  },
+  {
+   "cp": "08041",
+   "barrios": [
+    "el Guinardó"
+   ]
+  },
+  {
+   "cp": "08042",
+   "barrios": [
+    "la Guineueta",
+    "les Roquetes",
+    "Canyelles"
+   ]
+  }
+ ],
+ "municipios": [
+  {
+   "nombre": "L'Hospitalet de Llobregat",
+   "cps": [
+    "08901",
+    "08902",
+    "08903",
+    "08904",
+    "08905",
+    "08906",
+    "08907",
+    "08908"
+   ]
+  },
+  {
+   "nombre": "Badalona",
+   "cps": [
+    "08911",
+    "08912",
+    "08913",
+    "08914",
+    "08915",
+    "08916",
+    "08917",
+    "08918"
+   ]
+  },
+  {
+   "nombre": "Santa Coloma de Gramenet",
+   "cps": [
+    "08921",
+    "08922",
+    "08923",
+    "08924"
+   ]
+  },
+  {
+   "nombre": "Sant Adrià de Besòs",
+   "cps": [
+    "08930"
+   ]
+  },
+  {
+   "nombre": "Cornellà de Llobregat",
+   "cps": [
+    "08940"
+   ]
+  },
+  {
+   "nombre": "Esplugues de Llobregat",
+   "cps": [
+    "08950"
+   ]
+  },
+  {
+   "nombre": "Sant Just Desvern",
+   "cps": [
+    "08960"
+   ]
+  },
+  {
+   "nombre": "Sant Joan Despí",
+   "cps": [
+    "08970"
+   ]
+  },
+  {
+   "nombre": "Sant Boi de Llobregat",
+   "cps": [
+    "08830"
+   ]
+  }
+ ]
+}
