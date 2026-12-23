@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Recorrido 3D</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;padding:24px;box-sizing:border-box;background:#26302d;color:#fff;font:500 17px/1.45 system-ui,sans-serif}h1{font-size:30px;margin:0 0 8px}p{margin:0;color:#c9d3cf;max-width:34ch}</style>
+</head><body><main><h1>Recorrido 3D</h1><p id="t" role="status">Cargando…</p></main>
+<script>
+(async()=>{const t=document.getElementById('t'),di=s=>{t.textContent=s};
+if(self.top!==self){document.body.textContent='';return}
+const c=location.hash.slice(1);
+if(!c)return di('A este enlace le falta la parte final. Ábrelo completo, tal como te lo enviaron.');
+if(!self.DecompressionStream||!self.crypto||!crypto.subtle)return di('Este navegador es antiguo. Actualízalo o abre el enlace en otro móvil u ordenador.');
+let h;
+try{const r=await fetch('datos.bin');if(!r.ok)throw 0;h=new Uint8Array(await r.arrayBuffer())}catch(e){return di('No se ha podido descargar. Revisa la conexión y vuelve a abrir el enlace.')}
+try{const k=await crypto.subtle.importKey('raw',Uint8Array.from(atob(c.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0)),'AES-GCM',false,['decrypt']);
+const d=await crypto.subtle.decrypt({name:'AES-GCM',iv:h.slice(0,12)},k,h.slice(12));
+h=await new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('gzip'))).text()}catch(e){return di('El enlace no es correcto. Pide que te lo envíen otra vez.')}
+document.open();document.write(h);document.close()})();
+addEventListener('hashchange',()=>location.reload());
+</script></body></html>
