@@ -11,7 +11,7 @@ const c=location.hash.slice(1);
 if(!c)return di('A este enlace le falta la parte final. Ábrelo completo, tal como te lo enviaron.');
 if(!self.DecompressionStream||!self.crypto||!crypto.subtle)return di('Este navegador es antiguo. Actualízalo o abre el enlace en otro móvil u ordenador.');
 let h;
-try{const r=await fetch('datos.bin');if(!r.ok)throw 0;h=new Uint8Array(await r.arrayBuffer())}catch(e){return di('No se ha podido descargar. Revisa la conexión y vuelve a abrir el enlace.')}
+try{const r=await fetch('datos.bin',{cache:'no-cache'});if(!r.ok)throw 0;h=new Uint8Array(await r.arrayBuffer())}catch(e){return di('No se ha podido descargar. Revisa la conexión y vuelve a abrir el enlace.')}
 try{const k=await crypto.subtle.importKey('raw',Uint8Array.from(atob(c.replace(/-/g,'+').replace(/_/g,'/')),x=>x.charCodeAt(0)),'AES-GCM',false,['decrypt']);
 const d=await crypto.subtle.decrypt({name:'AES-GCM',iv:h.slice(0,12)},k,h.slice(12));
 h=await new Response(new Blob([d]).stream().pipeThrough(new DecompressionStream('gzip'))).text()}catch(e){return di('El enlace no es correcto. Pide que te lo envíen otra vez.')}
