@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="200" fill="#1a2229"/><g transform="translate(512 512) scale(1) translate(-520 -520)"><g fill="none" stroke-linejoin="miter" stroke-linecap="butt">
+<path d="M560 772H252V252H772V560" stroke="#fff" stroke-width="64"/>
+<path d="M252 512H430" stroke="#fff" stroke-width="44"/>
+<path d="M560 804V560" stroke="#f5a800" stroke-width="40"/>
+<path d="M560 560A212 212 0 0 1 772 772" stroke="#f5a800" stroke-width="22" stroke-dasharray="40 26"/>
+<path d="M740 772H804" stroke="#fff" stroke-width="64"/></g></g></svg>
